@@ -293,8 +293,8 @@ The bot will also show you a default template you can copy and use as-is.
 
 This controls how `{their_name}` is filled in your WhatsApp messages.
 
-- **First name only** → `Hi Rahul`
-- **Full name** → `Hi Rahul Sharma`
+- **First name only** → `Hi Ameya`
+- **Full name** → `Hi Ameya Agrawal`
 
 ---
 
@@ -322,14 +322,14 @@ For each card the bot shows a preview like:
 ```
 Contact details:
 
-👤 Name: Rahul Sharma
-🏢 Company: Acme Corp
-💼 Title: Head of Sales
-📞 Phone: +91 98765 43210
-📧 Email: rahul@acmecorp.com
-🌐 Website: www.acmecorp.com
-📝 Note: 🏢 Company: B2B SaaS platform for supply chain management.
-         👤 Person: Rahul Sharma leads sales at Acme, previously at Salesforce.
+👤 Name: Ameya Agrawal
+🏢 Company: MIT University
+💼 Title: Strategy Manager
+📞 Phone: +91 9158715200
+📧 Email: ameyabhusawal99@gmail.com
+🌐 Website: www.ameya.page
+📝 Note: 🏢 Company: Private University in Maharashtra
+         👤 Person: Ameya Agrawal works in the Chief of Staff function at the intersection of strategy and execution. He is also the author of book A Leap Within
 
 What would you like to do?
 [✅ Save] [✏️ Edit] [❌ Discard]
@@ -342,9 +342,9 @@ Saves the contact directly to your Google Contacts. If WhatsApp mode is enabled,
 Opens a field editor. Tap any field to correct it:
 
 ```
-[👤 Name: Rahul Sharma]  [🏢 Company: Acme Corp]
-[💼 Title: Head of Sale…] [📞 Phone: +9198765432…]
-[📧 Email: rahul@acme…]  [🌐 Website: www.acmec…]
+[👤 Name: Ameya Agrawal]  [🏢 Company: MIT]
+[💼 Title: Strategy Manager…] [📞 Phone: +919158715200…]
+[📧 Email: Ameya@mit…]  [🌐 Website: www.mit…]
 [📝 Note: 🏢 Company: …]
 [✅ Done editing]
 ```
@@ -364,11 +364,11 @@ Discards this card without saving anything.
 After saving (if WhatsApp mode is enabled), the bot shows:
 
 ```
-✅ Rahul Sharma saved to Google Contacts!
+✅ Ameya Agrawal saved to Google Contacts!
 
 📱 Send WhatsApp intro?
 
-Hi Rahul! Great meeting you at the conference. This is Alice...
+Hi Ameya! Great meeting you at the conference. This is Alice...
 
 [✏️ Edit message]   (Individual mode only)
 [💬 Open WhatsApp]  [⏭ Skip]
@@ -400,7 +400,7 @@ Send start to begin again.
 
 **Bad photo quality?** The bot will warn you if extraction fails. Try again with better lighting or a flatter angle.
 
-**Company missing?** The bot tries to infer the company from the email domain (e.g. `rahul@acmecorp.com` → `Acmecorp`). You can always edit it manually.
+**Company missing?** The bot tries to infer the company from the email domain (e.g. `Ameya@acmecorp.com` → `Acmecorp`). You can always edit it manually.
 
 **Multiple phone numbers or emails?** The bot handles them — they'll all be saved to Google Contacts.
 
@@ -476,4 +476,4 @@ PRs welcome! Ideas:
 
 ## License
 
-MIT — free to use, modify, and distribute.
+Ameya Agrawal — free to use, modify, and distribute.
