@@ -1,0 +1,19 @@
+# Telegram bot framework
+python-telegram-bot==21.5
+
+# Image handling
+Pillow>=10.0
+
+# Google APIs
+google-api-python-client>=2.100
+google-auth-httplib2>=0.2
+google-auth-oauthlib>=1.1
+
+# OpenAI (optional — for GPT-4o Vision; remove if you only want Tesseract)
+openai>=1.30
+
+# OCR fallback (optional — requires Tesseract binary; see README)
+pytesseract>=0.3.10
+
+# Environment variables
+python-dotenv>=1.0

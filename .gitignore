@@ -1,0 +1,30 @@
+# Secrets — never commit these
+.env
+credentials.json
+token.json
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+nohup.out
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
