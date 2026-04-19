@@ -413,6 +413,7 @@ Send start to begin again.
 ```
 card2contacts/
 ├── bot.py                ← Telegram bot (main entry point)
+├── mcp_server.py         ← MCP server — use from Claude Code directly
 ├── extractor.py          ← GPT-4o Vision / Tesseract OCR extraction
 ├── google_contacts.py    ← Google People API integration
 ├── researcher.py         ← Web research via GPT-4o + live web search
@@ -422,6 +423,42 @@ card2contacts/
 ├── credentials.json      ← YOU add this (Google OAuth) — never committed
 └── token.json            ← Auto-generated after first Google auth — never committed
 ```
+
+---
+
+## Using as a Claude Code MCP server
+
+Instead of (or alongside) the Telegram bot, you can call card2contacts directly from Claude Code. Paste contact details into chat and Claude will save them to your Google Contacts and hand you back a WhatsApp link.
+
+### One-time setup
+
+1. Install the MCP dependency:
+   ```bash
+   source venv/bin/activate
+   pip install -r requirements.txt        # picks up mcp>=1.0
+   ```
+
+2. Register the server with Claude Code. From the project folder:
+   ```bash
+   claude mcp add card2contacts \
+       --scope user \
+       -- /Users/Ameya/Desktop/card2contacts/venv/bin/python3 \
+          /Users/Ameya/Desktop/card2contacts/mcp_server.py
+   ```
+   (Adjust the paths if your project lives elsewhere.)
+
+3. Restart Claude Code. You should now see the `save_contact_to_google` tool available.
+
+### The tool
+
+`save_contact_to_google(name, phone, email, company, title, address, website, note, wa_message, wa_name_format, research)`
+
+What it does:
+1. Runs web research on the person + company, **disambiguated by email/website domain** so the right company is found (and the person is cross-verified as working there).
+2. Combines your note with the research and saves to Google Contacts.
+3. Returns a `wa.me` click-to-chat link with your pre-filled WhatsApp message.
+
+Placeholders inside `wa_message`: `{their_name}`, `{company}`, `{your_name}`, `{your_number}`.
 
 ---
 

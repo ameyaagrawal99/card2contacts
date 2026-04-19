@@ -17,3 +17,6 @@ pytesseract>=0.3.10
 
 # Environment variables
 python-dotenv>=1.0
+
+# MCP server (for Claude Code integration)
+mcp>=1.0
